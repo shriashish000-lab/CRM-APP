@@ -6,7 +6,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      CRM_URL: ${{ vars.CRM_URL }}
+      CRM_URL: https://managementsoft.co.in/crm/
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-java@v5
